@@ -1,0 +1,5 @@
+{
+  "name": "iFood Fit AI",
+  "description": "An intelligent assistant helping athletes find healthy meal options based on their location.",
+  "requestFramePermissions": []
+}
